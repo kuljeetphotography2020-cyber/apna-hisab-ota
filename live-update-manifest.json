@@ -1,7 +1,7 @@
 {
   "version": "0.0.0-1b280722",
   "buildTime": "2026-12-17T03:40:54.559Z",
-  "bundleUrl": "https://github.com/kuljeetphotography2020-cyber/apna-hisab/releases/download/ota-latest/bundle.zip",
+  "bundleUrl": "https://raw.githubusercontent.com/kuljeetphotography2020-cyber/apna-hisab-ota/main/bundle.zip",
   "sha256": "4e048a48ad88f9072f939d4ed9a0797d0638531fa9e0b1b5d1e0ee553ece88d0",
   "minNativeVersion": "1.0.0",
   "fileCount": 11,
